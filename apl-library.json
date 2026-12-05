@@ -1,14 +1,15 @@
 {
   "name": "cherrypy",
   "package": "cherrypy",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "مكتبة cherrypy — إطار ويب للغة APL",
   "description": "إطار ويب. كلمات عربية للغة APL تلف حزمة cherrypy.",
   "entry": "cherrypy_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
-    "cherrypy"
+    "cherrypy",
+    "jaraco.collections"
   ],
   "libraries": [],
   "keywords": [
